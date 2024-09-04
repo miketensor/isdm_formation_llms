@@ -1,5 +1,5 @@
 <div align="center">
-<img src="images/llm_banner.png" alt="Logo">
+<img src="images/llm_header.png" alt="Logo">
 </div>
 
 <!-- BADGES -->
