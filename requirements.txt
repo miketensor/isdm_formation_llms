@@ -1,0 +1,6 @@
+chromadb
+torch
+tqdm
+transformers
+langchain
+ipykernel
