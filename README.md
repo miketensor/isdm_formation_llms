@@ -57,6 +57,8 @@ Les slides sont disponibles [ci-contre](Slides_LLMs.pdf).
 - [Chat ISDM](https://chat.crocc.meso.umontpellier.fr/) et sa [documentation](https://gitlab.in2p3.fr/isdm_formation/isdm_chat)
 - [LLM playground](https://textsynth.com/)
 - [LLM battle arena](https://lmarena.ai/)
+- [LLM visualization](https://bbycroft.net/llm) ou visualiser graphiquement 
+- Interpréter les sorties intermédiaires d'un GPT avec le [logit lens](https://www.lesswrong.com/posts/AcKRB8wDpdaN6v6ru/interpreting-gpt-the-logit-lens)
 
 ## Licence
 
