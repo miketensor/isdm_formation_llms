@@ -25,7 +25,8 @@
     </li>
     <li><a href="#introduction">Introduction</a></li>
     <li><a href="#ressources">Ressources</a></li>
-    <li><a href="#licence">Licence</a></li
+    <li><a href="#sondage">Sondage</a></li>
+    <li><a href="#licence">Licence</a></li>
     <li><a href="#contact">Contact</a></li>
   </ol>
 </details>
@@ -57,8 +58,14 @@ Les slides sont disponibles [ci-contre](Slides_LLMs.pdf).
 - [Chat ISDM](https://chat.crocc.meso.umontpellier.fr/) et sa [documentation](https://gitlab.in2p3.fr/isdm_formation/isdm_chat)
 - [LLM playground](https://textsynth.com/)
 - [LLM battle arena](https://lmarena.ai/)
-- [LLM visualization](https://bbycroft.net/llm) ou visualiser graphiquement 
+- [LLM visualization](https://bbycroft.net/llm) ou visualiser graphiquement
 - Interpréter les sorties intermédiaires d'un GPT avec le [logit lens](https://www.lesswrong.com/posts/AcKRB8wDpdaN6v6ru/interpreting-gpt-the-logit-lens)
+
+## Sondage
+
+Vous trouverez [ici](https://sondage.umontpellier.fr/ls/index.php/773175?lang=fr) un sondage de retour à remplir après la formation, pour nous indiquer votre avis.\
+Ce questionnaire est anyonyme et court, il ne devrait pas vous prendre plus de 3 minutes à remplir.\
+Merci d'avance pour votre participation !
 
 ## Licence
 
