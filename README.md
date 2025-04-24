@@ -59,6 +59,8 @@ Les slides sont disponibles [ci-contre](Slides_LLMs.pdf).
 - [LLM playground](https://textsynth.com/)
 - [LLM battle arena](https://lmarena.ai/)
 - [LLM visualization](https://bbycroft.net/llm) ou visualiser graphiquement
+- Ecco Python library for analysing and visualizing NLP language models [Github Repo](https://github.com/jalammar/ecco)
+- Visualizing attention in NLP models with [BertViz](https://github.com/jessevig/bertviz)
 - Interpréter les sorties intermédiaires d'un GPT avec le [logit lens](https://www.lesswrong.com/posts/AcKRB8wDpdaN6v6ru/interpreting-gpt-the-logit-lens)
 
 ## Sondage
